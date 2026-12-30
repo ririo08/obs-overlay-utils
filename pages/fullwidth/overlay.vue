@@ -1,5 +1,5 @@
 <script setup lang="ts">
-definePageMeta({ layout: 'overlay' })
+definePageMeta({ layout: 'overlay', colorMode: 'light' })
 
 useHead({
   link: [

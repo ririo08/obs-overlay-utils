@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* OBS browser sources must remain transparent, independent of the UI theme. */
+html:has(.obs-overlay), body:has(.obs-overlay) {
+  background: transparent;
+}
