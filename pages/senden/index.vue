@@ -17,7 +17,7 @@ const createdUrl = computed(() => {
     <h2 class="text-2xl">
       チャンネル登録お願いします定期表示
     </h2>
-    <UFormGroup
+    <UFormField
       class="mt-2"
       label="Google API Key"
     >
@@ -25,9 +25,9 @@ const createdUrl = computed(() => {
         v-model="key"
         type="text"
       />
-    </UFormGroup>
+    </UFormField>
 
-    <UFormGroup
+    <UFormField
       class="mt-2"
       label="Channel ID"
     >
@@ -35,24 +35,24 @@ const createdUrl = computed(() => {
         v-model="channelId"
         type="text"
       />
-    </UFormGroup>
+    </UFormField>
 
-    <UFormGroup
+    <UFormField
       class="mt-2"
     >
       以下URLをコピーしてOBSに貼り付けてください
-    </UFormGroup>
+    </UFormField>
 
-    <UFormGroup
+    <UFormField
       class="mt-2"
     >
       <UButton
         :to="createdUrl"
-        color="orange"
+        color="warning"
       >
         チャンネル登録お願いします定期表示
       </UButton>
-    </UFormGroup>
+    </UFormField>
 
     <UCard class="mt-6">
       <template #header>

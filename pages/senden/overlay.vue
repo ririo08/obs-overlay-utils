@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { useRouteQuery } from '@vueuse/router'
 
-definePageMeta({ layout: 'overlay' })
+definePageMeta({ layout: 'overlay', colorMode: 'light' })
 
 useHead({
   link: [

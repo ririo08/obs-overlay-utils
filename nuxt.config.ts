@@ -15,6 +15,9 @@ export default defineNuxtConfig({
       title: 'OBS Overlay ユーティリティ',
     },
   },
+  css: ['~/assets/css/main.css'],
+
+  ui: { fonts: false },
 
   compatibilityDate: '2024-12-25',
 
