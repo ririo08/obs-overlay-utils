@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Dt as e,Ut as r,qt as n,t}from"#entry";var i={},a={class:`obs-overlay`},o=t(i,[[`render`,function(t,i){return r(),e(`section`,a,[n(t.$slots,`default`)])}]]);export{o as default};

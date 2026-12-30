@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+function e(){return{encodeBase64:e=>{let t=JSON.stringify(e);return btoa(encodeURIComponent(t))},decodeBase64:e=>{let t=decodeURIComponent(atob(e));return JSON.parse(t)}}}export{e as t};

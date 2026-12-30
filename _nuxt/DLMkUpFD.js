@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Dt as e,Ut as r,qt as n,t,wt as i}from"#entry";var a={},o={class:`max-w-xl m-auto`},s={class:`mt-4`},c=t(a,[[`render`,function(t,a){return r(),e(`section`,o,[a[0]||=i(`h1`,{class:`text-3xl text-center mt-2 font-bold`},` OBS Overlay ユーティリティ `,-1),i(`section`,s,[n(t.$slots,`default`)])])}]]);export{c as default};

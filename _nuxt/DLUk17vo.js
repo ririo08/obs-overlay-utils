@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=`0123456789abcdef`;Array.from({length:256},(t,n)=>e.charAt(n>>4)+e.charAt(n&15));function t(e){return function(e){let{high:t,low:n}=function(e){let t=e.length,n=0,r=0,i=8997,a=0,o=33826,s=0,c=40164,l=0,u=52210;for(;n<t;)i^=e.charCodeAt(n++),r=i*435,a=o*435,s=c*435,l=u*435,s+=i<<8,l+=o<<8,a+=r>>>16,i=r&65535,s+=a>>>16,o=a&65535,u=l+(s>>>16)&65535,c=s&65535;return{high:(u<<16|c)>>>0,low:(o<<16|i)>>>0}}(e);return BigInt(t)<<32n|BigInt(n)}(e).toString(36)}export{t};

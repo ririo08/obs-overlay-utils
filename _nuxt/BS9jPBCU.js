@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ct as e,Dt as t,Lt as n,Ut as r,jt as i,mn as a,yn as o}from"#entry";var s=Object.assign(i({__name:`OutLineText`,props:{label:{},stroke:{default:6},color:{default:`black`}},setup(i){let s=i,c=e(()=>{let e=[],t=1/s.stroke;for(let n=0;n<2*Math.PI;n+=t){let t=Math.cos(n)*s.stroke,r=Math.sin(n)*s.stroke;e.push(`${t}px ${r}px ${s.color}`)}return{textShadow:e.join(`, `)}});return(e,s)=>(r(),t(`span`,n(e.$attrs,{style:a(c)}),o(i.label),17))}}),{__name:`OutLineText`});export{s as t};
